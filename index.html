@@ -1,0 +1,83 @@
+<pre><!DOCTYPE html>
+<html>
+<script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.6.9/angular.min.js"></script>
+<head>
+
+<title> Dažādu ģeometrijas figūru laukumu aprēķināšanas kalkulatori </title>
+
+</head>
+<body>
+
+<h1 style="text-align: center;"><b>Dažādu ģeometrisku figūru laukumu aprēķināšanas kalkulatori</b></h1>
+
+<p><font face = "Verdana" size = "4" color = "#000000">
+
+<div data-ng-app="" data-ng-init="Trijstura_Augstums=0;Trijstura_Mala_Pret_Kuru_Novilkts_Augstums=0; r=0; Garums=0; Platums=0; Kvadrata_Mala=0; Pamats_Isakais=0; Pamats_Garakais=0; Trapeces_Augstums=0; Romba_Mala=0; Romba_Augstums=0; Paralelograma_Augstums=0; Romba_Augstums=0" style="text-align: center;">
+
+<hr>
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/41/Circ1.svg" alt="Rinķis" style="width:500px; height:500px;">
+<hr>
+
+<h2>Riņķa laukuma kalkulators</h2>
+Rādius (r): <input type="number" ng-model="r" min="0">
+<p><b>Laukums:</b> {{(3.14159)*(r*r)}}</p>
+
+<hr>
+<img src="https://r2.cdn.uzdevumi.lv/8030b05b-cd72-4f24-a5f6-c0bdcd3b3a48/taisnst%C5%ABrisab.jpg" alt="Taisnstūris" style="width:500px;height:300px;">
+<hr>
+
+<h2>Taisnstūra laukuma kalkulators</h2>
+Garums (a): <input type="number" ng-model="Garums" min="0">
+Platums (b): <input type="number" ng-model="Platums" min="0">
+<p><b>Laukums:</b> {{(Garums*Platums)}}</p>
+
+<hr>
+<img src="https://r2.cdn.uzdevumi.lv/2dbef493-431a-4ea3-957b-21d9dbe07c67/68.svg" alt="Trijstūris" style="width:400px;height:400px;">
+<hr>
+
+<h2>Trijstūra laukuma kalkulators</h2>
+Trijstūra Augstums (ha): <input type="number" ng-model="Trijstura_Augstums" min="0">
+Trijstūra Mala Pret Kuru Novilkts Augstums (a): <input type="number" ng-model="Trijstura_Mala_Pret_Kuru_Novilkts_Augstums" min="0">
+<p><b>Laukums:</b> {{((Trijstura_Augstums*Trijstura_Mala_Pret_Kuru_Novilkts_Augstums)/2)}}</p>
+
+<hr>
+<img src="https://r2.cdn.uzdevumi.lv/22b51feb-2fbc-440b-9c2f-267c73b8129f/kvadr%C4%81tsaa.jpg" alt="Kvadrāts" style="width:400px;height:400px;">
+<hr>
+
+<h2>Kvadrāta laukuma kalkulators</h2>
+Kvadrāta malu garums (a): <input type="number" ng-model="Kvadrata_Mala" min="0">
+<p><b>Laukums:</b> {{(Kvadrata_Mala*Kvadrata_Mala)}}</p>
+
+<hr>
+<img src="https://r2.cdn.uzdevumi.lv/55cd510c-58e8-49b0-acfa-492efda40c44/Trapece%20%28%29burtini.JPG" alt="Trapeces" style="width:400px;height:400px;">
+<hr>
+
+<h2>Trapeces laukuma kalkulators</h2>
+Trapeces īsākais pamats (a): <input type="number" ng-model="Pamats_Isakais" min="0">
+Trapeces garākais pamats (b): <input type="number" ng-model="Pamats_Garakais" min="0">
+Trapeces augstums (h): <input type="number" ng-model="Trapeces_Augstums" min="0">
+<p><b>Laukums:</b> {{(((Pamats_Isakais+Pamats_Garakais)/2)*Trapeces_Augstums)}}</p>
+
+<hr>
+<img src="https://r2.cdn.uzdevumi.lv/bf430e62-af0d-4e7e-9b22-16771e8934a1/paralelograms%202.jpg" alt="Paralelograma" style="width:400px;height:400px;">
+<img src="https://r2.cdn.uzdevumi.lv/d74b5ecb-4f1f-464f-bf17-a44e6a63e102/paralelograms.jpg" alt="Paralelograma" style="width:400px;height:400px;">
+<hr>
+
+<h2>Paralelograma laukuma kalkulators</h2>
+Paralelograma augstums (ha vai hb): <input type="number" ng-model="Paralelograma_Augstums" min="0">
+Paralelograma mala pret kuru novilkts augstums (a vai b): <input type="number" ng-model="Paralelograma_Mala" min="0">
+<p><b>Laukums:</b> {{(Paralelograma_Augstums*Paralelograma_Mala)}}</p>
+
+<hr>
+<img src="https://r2.cdn.uzdevumi.lv/22af0f86-e5fb-46ee-a3cd-e1528c672d87/70.svg" alt="Romba" style="width:500px;height:400px;">
+<img src="https://r2.cdn.uzdevumi.lv/dd79d4cb-d226-4819-b232-384889e2ab62/71.svg" alt="Romba" style="width:500px;height:400px;">
+<hr>
+
+<h2>Romba laukuma kalkulators</h2>
+Romba mala (a): <input type="number" ng-model="Romba_Mala" min="0">
+Romba augstums (h): <input type="number" ng-model="Romba_Augstums" min="0">
+<p><b>Laukums:</b> {{(Romba_Mala*Romba_Augstums)}}</p>
+
+</div>
+</body>
+</html>
